@@ -1,0 +1,18 @@
+[
+  {
+    "id": "be26a9aa-4c62-42b8-b856-2721fa952b50",
+    "task": "Dsa Lab Task 1",
+    "done": false,
+    "created_at": "2025-08-28T17:59:51",
+    "deadline": "2025-08-31",
+    "details": "google classroom lists task"
+  },
+  {
+    "id": "f6eafbe8-ccd6-411f-9d5d-10d8ed5e9207",
+    "task": "Ai Lab Task",
+    "done": false,
+    "created_at": "2025-08-28T18:00:20",
+    "deadline": "2025-09-03",
+    "details": "weekly tasks"
+  }
+]
